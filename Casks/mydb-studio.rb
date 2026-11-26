@@ -1,6 +1,6 @@
 cask "mydb-studio" do
-  version "0.1.7"
-  sha256 "629390c82169fe124f01f0f7910f5433e697c112d80415effb41f63ceecc3dbe"
+  version "0.1.8"
+  sha256 "1c8bf3d6b2fb160d20b860407b46a6f6c1f422ecb4564abce4ea0bbbe486ffcd"
 
   url "https://github.com/mydb-studio/releases/releases/download/v#{version}/myDB_Studio_#{version}_universal.dmg"
   name "myDB Studio"
